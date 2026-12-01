@@ -42,76 +42,20 @@
     "mz:is_current":1,
     "mz:max_zoom":11.0,
     "mz:min_zoom":9.0,
-    "name:ara_x_preferred":[
-        "\u0645\u0642\u0627\u0637\u0639\u0629 \u0632\u063a\u0631\u0628"
-    ],
-    "name:aze_x_preferred":[
-        "Zaqreb jupaniyas\u0131"
-    ],
-    "name:bar_x_preferred":[
-        "Gspanschoft Zagreb"
-    ],
-    "name:bel_x_preferred":[
-        "\u0417\u0430\u0433\u0440\u0430\u0431\u0441\u043a\u0430\u044f \u0436\u0443\u043f\u0430\u043d\u0456\u044f"
-    ],
-    "name:ben_x_preferred":[
-        "\u099c\u09be\u0997\u09b0\u09c7\u09ac \u0995\u09be\u0989\u09a8\u09cd\u099f\u09bf"
-    ],
-    "name:bos_x_preferred":[
-        "Zagreba\u010dka \u017eupanija"
-    ],
-    "name:bul_x_preferred":[
-        "\u0417\u0430\u0433\u0440\u0435\u0431\u0441\u043a\u0430 \u0436\u0443\u043f\u0430\u043d\u0438\u044f"
-    ],
-    "name:cat_x_preferred":[
-        "Comtat de Zagreb"
-    ],
-    "name:ceb_x_preferred":[
-        "Zagreb County"
-    ],
-    "name:ces_x_preferred":[
-        "Z\u00e1h\u0159ebsk\u00e1 \u017eupa"
-    ],
-    "name:cor_x_preferred":[
-        "Konteth Zagreb"
-    ],
-    "name:cym_x_preferred":[
-        "Sir Zagreb"
-    ],
-    "name:dan_x_preferred":[
-        "Zagreb County"
-    ],
     "name:deu_x_preferred":[
         "Zagreb"
     ],
     "name:deu_x_variant":[
-        "Gespanschaft Zagreb",
         "Zagreb Stadt"
     ],
     "name:ell_x_preferred":[
         "\u0396\u03ac\u03b3\u03ba\u03c1\u03b5\u03bc\u03c0"
     ],
-    "name:ell_x_variant":[
-        "\u0396\u03bf\u03c5\u03c0\u03b1\u03bd\u03af\u03b1 \u03c4\u03bf\u03c5 \u0396\u03ac\u03b3\u03ba\u03c1\u03b5\u03bc\u03c0"
-    ],
     "name:eng_x_preferred":[
         "Grad Zagreb"
     ],
     "name:eng_x_variant":[
-        "City of Zagreb",
-        "Zagreb County"
-    ],
-    "name:epo_x_preferred":[
-        "Zagreba provinco"
-    ],
-    "name:est_x_preferred":[
-        "Zagrebi maakond"
-    ],
-    "name:eus_x_preferred":[
-        "Zagreb eskualdea"
-    ],
-    "name:fas_x_preferred":[
-        "\u0627\u06cc\u0627\u0644\u062a \u0632\u0627\u06af\u0631\u0628"
+        "City of Zagreb"
     ],
     "name:fin_x_preferred":[
         "Zagreb"
@@ -122,68 +66,14 @@
     "name:fra_x_variant":[
         "Comitat de Zagreb"
     ],
-    "name:frr_x_preferred":[
-        "Zagreb lun"
-    ],
-    "name:gle_x_preferred":[
-        "Contae S\u00e1grab"
-    ],
-    "name:guj_x_preferred":[
-        "\u0a9d\u0abe\u0a97\u0acd\u0ab0\u0ac7\u0aac \u0a95\u0abe\u0a89\u0aa8\u0acd\u0a9f\u0ac0"
-    ],
-    "name:hin_x_preferred":[
-        "\u091c\u093c\u093e\u0917\u094d\u0930\u0947\u092c \u0915\u093e\u0909\u0902\u091f\u0940"
-    ],
-    "name:hrv_x_preferred":[
-        "Zagreba\u010dka \u017eupanija"
-    ],
-    "name:hun_x_preferred":[
-        "Z\u00e1gr\u00e1b megye"
-    ],
     "name:hyw_x_preferred":[
         "\u0536\u0561\u0572\u0580\u0567\u057a"
-    ],
-    "name:ind_x_preferred":[
-        "Kabupaten Zagreb"
     ],
     "name:ita_x_preferred":[
         "Zagabria"
     ],
-    "name:jpn_x_preferred":[
-        "\u30b6\u30b0\u30ec\u30d6\u90e1"
-    ],
-    "name:kan_x_preferred":[
-        "\u0c9d\u0cbe\u0c97\u0ccd\u0cb0\u0cc6\u0cac\u0ccd \u0c95\u0ccc\u0c82\u0c9f\u0cbf"
-    ],
-    "name:kat_x_preferred":[
-        "\u10d6\u10d0\u10d2\u10e0\u10d4\u10d1\u10d8\u10e1 \u10dd\u10da\u10e5\u10d8"
-    ],
     "name:kor_x_preferred":[
         "\uc790\uadf8\ub808\ube0c \uc9c1\ud560\uc2dc"
-    ],
-    "name:kor_x_variant":[
-        "\uc790\uadf8\ub808\ube0c\uc8fc"
-    ],
-    "name:lat_x_preferred":[
-        "Zagrebiensis"
-    ],
-    "name:lav_x_preferred":[
-        "Zagrebas \u017eup\u0101nija"
-    ],
-    "name:lit_x_preferred":[
-        "Zagrebo apskritis"
-    ],
-    "name:mar_x_preferred":[
-        "\u091d\u0917\u093e\u092c\u0947\u092c \u0915\u093e\u0909\u0902\u091f\u0940"
-    ],
-    "name:mkd_x_preferred":[
-        "\u0417\u0430\u0433\u0440\u0435\u043f\u0441\u043a\u0430 \u0436\u0443\u043f\u0430\u043d\u0438\u0458\u0430"
-    ],
-    "name:msa_x_preferred":[
-        "Zagreb County"
-    ],
-    "name:nan_x_preferred":[
-        "Zagreb K\u016bn"
     ],
     "name:nld_x_preferred":[
         "Zagreb"
@@ -197,98 +87,23 @@
     "name:nob_x_variant":[
         "Zagreb"
     ],
-    "name:oss_x_preferred":[
-        "\u0417\u0430\u0433\u0440\u0435\u0431\u044b \u0436\u0443\u043f\u0430\u043d\u0438"
-    ],
-    "name:pnb_x_preferred":[
-        "\u0636\u0644\u0639 \u0632\u0627\u063a\u0631\u0628"
-    ],
-    "name:pol_x_preferred":[
-        "Zagreba\u010dka \u017eupanija"
-    ],
-    "name:pol_x_variant":[
-        "\u017bupania zagrzebska"
-    ],
-    "name:por_x_preferred":[
-        "Condado de Zagreb"
-    ],
-    "name:ron_x_preferred":[
-        "Cantonul Zagreb"
-    ],
-    "name:ron_x_variant":[
-        "cantonul Zagreb"
-    ],
-    "name:rus_x_preferred":[
-        "\u0417\u0430\u0433\u0440\u0435\u0431\u0441\u043a\u0430\u044f \u0436\u0443\u043f\u0430\u043d\u0438\u044f"
-    ],
-    "name:sco_x_preferred":[
-        "Zagreb Coonty"
-    ],
-    "name:sin_x_preferred":[
-        "\u0dc3\u0d9c\u0dca\u200d\u0dbb\u0dd9\u0db6\u0dca \u0db4\u0dca\u200d\u0dbb\u0dcf\u0db1\u0dca\u0dad\u0dba"
-    ],
-    "name:slk_x_preferred":[
-        "Z\u00e1hrebsk\u00e1 \u017eupa"
-    ],
-    "name:slv_x_preferred":[
-        "Zagreb\u0161ka \u017eupanija"
-    ],
-    "name:sme_x_preferred":[
-        "Zagreb guovlu"
-    ],
-    "name:smn_x_preferred":[
-        "Zagreb pirr\u00e2d\u00e2hkodde"
-    ],
     "name:sms_x_preferred":[
         "Zagreb"
     ],
     "name:spa_x_preferred":[
         "Zagreb"
     ],
-    "name:sqi_x_preferred":[
-        "Zhupania e Zagrebit"
-    ],
-    "name:srp_x_preferred":[
-        "\u0417\u0430\u0433\u0440\u0435\u0431\u0430\u0447\u043a\u0430 \u0436\u0443\u043f\u0430\u043d\u0438\u0458\u0430"
-    ],
     "name:swe_x_preferred":[
         "Zagreb stad"
     ],
-    "name:swe_x_variant":[
-        "Zagrebs l\u00e4n"
-    ],
-    "name:tam_x_preferred":[
-        "\u0b9a\u0b95\u0bcd\u0bb0\u0bc7\u0baa\u0bcd \u0b95\u0bb5\u0bc1\u0ba3\u0bcd\u0b9f\u0bbf"
-    ],
-    "name:tel_x_preferred":[
-        "\u0c1c\u0c3e\u0c17\u0c4d\u0c30\u0c46\u0c2c\u0c4d \u0c15\u0c4c\u0c02\u0c1f\u0c40"
-    ],
     "name:tha_x_preferred":[
         "\u0e0b\u0e32\u0e40\u0e01\u0e23\u0e47\u0e1a"
-    ],
-    "name:tha_x_variant":[
-        "\u0e40\u0e17\u0e28\u0e21\u0e13\u0e11\u0e25\u0e0b\u0e32\u0e40\u0e01\u0e23\u0e47\u0e1a"
-    ],
-    "name:tur_x_preferred":[
-        "Zagreb B\u00f6lgesi"
-    ],
-    "name:ukr_x_preferred":[
-        "\u0417\u0430\u0433\u0440\u0435\u0431\u0441\u044c\u043a\u0430 \u0436\u0443\u043f\u0430\u043d\u0456\u044f"
-    ],
-    "name:urd_x_preferred":[
-        "\u0632\u06af\u0631\u06cc\u0628 \u06a9\u0627\u0624\u0646\u0679\u06cc"
     ],
     "name:vie_x_preferred":[
         "Zagreb"
     ],
     "name:war_x_preferred":[
         "Zagreb"
-    ],
-    "name:wuu_x_preferred":[
-        "\u8428\u683c\u52d2\u5e03\u53bf"
-    ],
-    "name:zho_x_preferred":[
-        "\u85a9\u683c\u52d2\u5e03\u7e23"
     ],
     "ne:abbrev":"",
     "ne:adm0_a3":"HRV",
@@ -392,7 +207,7 @@
         "iso:id":"HR-21",
         "qs:local_id":"21",
         "unlc:id":"HR-21",
-        "wd:id":"Q27038"
+        "wd:id":"Q1435"
     },
     "wof:concordances_official":"qs:local_id",
     "wof:concordances_official_alt":[
@@ -415,7 +230,7 @@
         "hrv",
         "ita"
     ],
-    "wof:lastmodified":1695885270,
+    "wof:lastmodified":1796118347,
     "wof:name":"Grad Zagreb",
     "wof:parent_id":85633229,
     "wof:placetype":"region",
